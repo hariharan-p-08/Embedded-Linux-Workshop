@@ -31,15 +31,15 @@ Embedded-Linux-Workshop-Assessment/
 ├── README.md
 │
 ├── Day-1-User-and-Group-Management/
-│   ├── Day1_Documentation.docx
+│   ├── Day1_Documentation.pdf
 │   └── Screenshots/
 │
 ├── Day-2-APT-Package-Management/
-│   ├── Day2_Documentation.docx
+│   ├── Day2_Documentation.pdf
 │   └── Screenshots/
 │
 └── Day-3-Service-Management/
-    ├── Day3_Documentation.docx
+    ├── Day3_Documentation.pdf
     └── Screenshots/
 ```
 
