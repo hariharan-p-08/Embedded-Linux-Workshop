@@ -24,17 +24,22 @@ The work was carried out on a personal Linux environment. Screenshots are organi
 ## Repository Structure
 
 ```text
+Repository Structure
+
 Embedded-Linux-Workshop-Assessment/
 │
 ├── README.md
 │
 ├── Day-1-User-and-Group-Management/
+│   ├── Day1_Documentation.docx
 │   └── Screenshots/
 │
 ├── Day-2-APT-Package-Management/
+│   ├── Day2_Documentation.docx
 │   └── Screenshots/
 │
 └── Day-3-Service-Management/
+    ├── Day3_Documentation.docx
     └── Screenshots/
 ```
 
